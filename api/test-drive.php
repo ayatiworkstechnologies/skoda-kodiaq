@@ -33,13 +33,12 @@ if (!empty($form['website'])) {
     exit;
 }
 
-$endpoint = 'https://api.ayatiworks.com/api/v1/public/skoda-slavia/skoda_slavia_-_book_a_test_drive/records';
+$endpoint = 'https://api.ayatiworks.com/api/v1/public/skoda-slavia/%C5%A1koda_kodiaq_-_book_a_test_drive/records';
 $apiKey = 'cdf76e34f15e682a275ff49b5b4313fc209a3df302d2308b62547d381d8b4a3d';
 
 $payload = [
     'full_name' => $form['name'] ?? null,
     'city' => $form['city'] ?? null,
-    'dealer' => $form['dealer'] ?? null,
     'email_address' => $form['email'] ?? null,
     'mobile_number' => $form['phone'] ?? null,
     'preferred_date' => $form['date'] ?? null,
